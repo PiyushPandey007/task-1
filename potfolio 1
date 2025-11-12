@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piyush Pandey - Software Engineer</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Use Inter as the default font */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom styles for a subtle gradient text */
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(to right, #a5b4fc, #fbc2eb);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200 antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-gray-900/80 backdrop-blur-md fixed top-0 left-0 right-0 z-50 shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#about" class="text-2xl font-bold text-gradient">Piyush Pandey</a>
+            <div class="space-x-4 hidden md:block">
+                <a href="#about" class="px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">About</a>
+                <a href="#skills" class="px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">Skills</a>
+                <a href="#projects" class="px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">Projects</a>
+                <a href="#education" class="px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">Education</a>
+                <a href="#contact" class="px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">Contact</a>
+            </div>
+            <!-- Mobile Menu Button (optional, but good for responsiveness) -->
+            <button class="md:hidden text-gray-300" onclick="toggleMenu()">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2">
+            <a href="#about" class="block px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">About</a>
+            <a href="#skills" class="block px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">Skills</a>
+            <a href="#projects" class="block px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">Projects</a>
+            <a href="#education" class="block px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">Education</a>
+            <a href="#contact" class="block px-3 py-2 rounded-md text-gray-300 hover:bg-gray-800 hover:text-white transition-colors">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-8 pt-24"> <!-- pt-24 to offset fixed header -->
+
+        <!-- Section: About Me -->
+        <section id="about" class="min-h-screen flex flex-col md:flex-row items-center justify-center text-center md:text-left pt-16 md:pt-0">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <span class="text-lg font-medium text-indigo-400">Hello, I'm</span>
+                <h1 class="text-5xl md:text-7xl font-bold my-3 text-white">Piyush Pandey</h1>
+                <h2 class="text-2xl md:text-3xl font-medium text-gradient mb-6">C++, Java & MERN Stack Developer</h2>
+                <p class="text-lg text-gray-300 max-w-xl mx-auto md:mx-0">
+                    Dynamic and versatile software engineer with expertise across the stack. Proficient in building robust, high-performance applications using C++ and Java, and skilled in creating modern, responsive web experiences as a MERN stack developer. Passionate about problem-solving and translating complex ideas into elegant, functional code.
+                </p>
+                <a href="#contact" class="mt-8 inline-block bg-indigo-600 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:bg-indigo-700 transition-transform transform hover:scale-105">
+                    Get in Touch
+                </a>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <!-- 
+                  This code tells the browser to look for 'piyush formal pic .jpeg'
+                  in the *same folder* as this index.html file.
+                  NOTE: File names with spaces can sometimes cause issues.
+                -->
+                <img src="piyush formal pic .jpeg" 
+                     alt="Piyush Pandey" 
+                     class="w-64 h-64 md:w-96 md:h-96 rounded-full object-cover shadow-2xl border-4 border-indigo-500/30">
+            </div>
+        </section>
+
+        <!-- Section: Projects -->
+        <section id="projects" class="py-20 bg-gray-900">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-gray-800 rounded-2xl shadow-xl overflow-hidden group">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-white">Python-Based Project</h3>
+                        <p class="text-gray-300 mb-6">A brief description of your Python project. What problem does it solve? What technologies were used?</p>
+                        <a href="#" class="font-medium text-indigo-400 hover:text-indigo-300 transition-colors">View on GitHub &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="bg-gray-800 rounded-2xl shadow-xl overflow-hidden group">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 text-white">AI Chatbot</h3>
+                        <p class="text-gray-300 mb-6">A description of your AI chatbot. What frameworks or APIs did you use? What are its key features?</p>
+                        <a href="#" class="font-medium text-indigo-400 hover:text-indigo-300 transition-colors">View on GitHub &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Education -->
+        <section id="education" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">Education</h2>
+            <div class="max-w-3xl mx-auto bg-gray-800 p-8 rounded-2xl shadow-xl">
+                <div class="relative pl-8 border-l-2 border-indigo-500">
+                    <!-- Education Item 1 -->
+                    <div class="mb-8">
+                        <div class="absolute w-4 h-4 bg-indigo-600 rounded-full -left-2 top-1"></div>
+                        <h3 class="text-xl font-bold text-white">B.Tech Computer Science (CSE)</h3>
+                        <p class="text-lg text-indigo-300 mb-1">University Institute of Technology RGPV, Shivpuri</p>
+                        <p class="text-gray-400">2023 - 2027</p>
+                        <p class="text-gray-300 mt-2">Currently pursuing a Bachelor of Technology in Computer Science and Engineering, focusing on core concepts of software development and algorithms.</p>
+                    </div>
+                    <!-- Add more education items here if needed -->
+                    <!-- 
+                    <div class="mb-8">
+                        <div class="absolute w-4 h-4 bg-indigo-600 rounded-full -left-2 top-1"></div>
+                        <h3 class="text-xl font-bold text-white">Your Second Degree/Certification</h3>
+                        <p class="text-lg text-indigo-300 mb-1">Institution Name</p>
+                        <p class="text-gray-400">Year</p>
+                    </div>
+                    -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Contact -->
+        <section id="contact" class="py-20 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Get In Touch</h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                I'm always open to discussing new projects, creative ideas, or opportunities. Feel free to send me an email.
+            </p>
+            <a href="mailto:piyushpandey745@gmail.com" 
+               class="inline-block bg-indigo-600 text-white font-medium px-8 py-4 rounded-lg shadow-lg text-lg hover:bg-indigo-700 transition-transform transform hover:scale-105">
+                piyushpandey745@gmail.com
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 border-t border-gray-700">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-400">
+            <p>&copy; 2025 Piyush Pandey. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Simple JS for mobile menu toggle -->
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+            }
+        }
+    </script>
+
+</body>
+</html>
